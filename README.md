@@ -28,6 +28,7 @@
 | [aws-solutions-architect-labs](https://github.com/rirsoares/aws-solutions-architect-labs) | Labs práticos para AWS Solutions Architect |
 | [ccna-enterprise-labs](https://github.com/rirsoares/ccna-enterprise-labs) | Topologias e labs de redes Cisco (CCNA) |
 | [linux-administration-labs](https://github.com/rirsoares/linux-administration-labs) | Administração Linux: LVM, RAID, SSH, Samba, NFS |
+| [linux-studies](https://github.com/rirsoares/linux-studies) | Estudos estruturados de Shell Script e Linux Avançado |
 | [shell-scripts](https://github.com/rirsoares/shell-scripts) | Scripts de automação em Bash |
 | [terraform-labs](https://github.com/rirsoares/terraform-labs) | Infraestrutura como código com Terraform na AWS |
 | [ansible-labs](https://github.com/rirsoares/ansible-labs) | Automação de configurações com Ansible |
@@ -47,3 +48,4 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/rirsoares)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/rirsoares)
+
