@@ -10,6 +10,7 @@
 ## 🛠️ Tecnologias e Ferramentas
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white)
 ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=flat&logo=cisco&logoColor=white)
 ![VMware](https://img.shields.io/badge/VMware-607078?style=flat&logo=vmware&logoColor=white)
@@ -29,6 +30,7 @@
 | [ccna-enterprise-labs](https://github.com/rirsoares/ccna-enterprise-labs) | Topologias e labs de redes Cisco (CCNA) |
 | [linux-administration-labs](https://github.com/rirsoares/linux-administration-labs) | Administração Linux: LVM, RAID, SSH, Samba, NFS |
 | [linux-studies](https://github.com/rirsoares/linux-studies) | Estudos estruturados de Shell Script e Linux Avançado |
+| [docker-studies](https://github.com/rirsoares/docker-studies)                             | Estudos de Docker e material didático (containers, Dockerfile, Compose) |
 | [shell-scripts](https://github.com/rirsoares/shell-scripts) | Scripts de automação em Bash |
 | [terraform-labs](https://github.com/rirsoares/terraform-labs) | Infraestrutura como código com Terraform na AWS |
 | [ansible-labs](https://github.com/rirsoares/ansible-labs) | Automação de configurações com Ansible |
